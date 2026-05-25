@@ -1,0 +1,51 @@
+2026-05-25T15:00:00.995+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] c.r.p.PtitCntt2It211Ss10Ex2Application   : Starting PtitCntt2It211Ss10Ex2Application using Java 17.0.18 with PID 42024 (E:\Admin\Documents\PTIT_CNTT2_IT211\PTIT_CNTT2_IT211_SS10_EX2\build\classes\java\main started by Admin in E:\Admin\Documents\PTIT_CNTT2_IT211\PTIT_CNTT2_IT211_SS10_EX2)
+2026-05-25T15:00:00.998+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] c.r.p.PtitCntt2It211Ss10Ex2Application   : No active profile set, falling back to 1 default profile: "default"
+2026-05-25T15:00:01.038+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-25T15:00:01.038+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-25T15:00:01.654+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-25T15:00:01.714+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 3 JPA repository interfaces.
+2026-05-25T15:00:02.160+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-25T15:00:02.171+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-25T15:00:02.172+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-25T15:00:02.220+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1181 ms
+2026-05-25T15:00:02.396+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-25T15:00:02.466+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-25T15:00:02.948+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-25T15:00:02.984+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-25T15:00:03.315+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3a69f2a4
+2026-05-25T15:00:03.318+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-25T15:00:03.419+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_SS10_2?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: db_SS10_2/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-25T15:00:04.403+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-25T15:00:04.776+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:00:04.871+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-25T15:00:05.187+07:00  WARN 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-25T15:00:05.550+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-25T15:00:05.555+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [restartedMain] c.r.p.PtitCntt2It211Ss10Ex2Application   : Started PtitCntt2It211Ss10Ex2Application in 4.964 seconds (process running for 5.788)
+2026-05-25T15:04:26.442+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-25T15:04:26.443+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-25T15:04:26.446+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-25T15:06:56.546+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-9] c.r.p.service.impl.PaymentServiceImpl    : Bắt đầu khởi tạo tài khoản cho UserId: 1 với số dư: 10000.0
+2026-05-25T15:06:56.642+07:00  WARN 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.lang.IllegalArgumentException: Không tìm thấy người dùng với ID: 1]
+2026-05-25T15:08:41.207+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-8] c.r.p.service.impl.PaymentServiceImpl    : Bắt đầu khởi tạo tài khoản cho UserId: 1 với số dư: 10000.0
+2026-05-25T15:09:29.074+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-4] c.r.p.service.impl.PaymentServiceImpl    : Bắt đầu tạo đơn hàng PENDING cho UserId: 1, Tổng tiền: 1500.0
+2026-05-25T15:09:57.975+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-10] c.r.p.service.impl.PaymentServiceImpl    : Hệ thống tiếp nhận xử lý thanh toán: OrderId: 1, UserId: 1, Số tiền: 1500.0
+2026-05-25T15:09:58.723+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-10] c.r.p.service.impl.PaymentServiceImpl    : Thanh toán thành công [INFO]: Đơn hàng ID: 1 đã chuyển sang PAID. Số dư mới của User 1: 8500.0
+2026-05-25T15:10:43.898+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-1] c.r.p.service.impl.PaymentServiceImpl    : Hệ thống tiếp nhận xử lý thanh toán: OrderId: 1, UserId: 1, Số tiền: 1500.0
+2026-05-25T15:10:43.905+07:00  WARN 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-1] c.r.p.service.impl.PaymentServiceImpl    : Thanh toán thất bại [WARN]: Đơn hàng ID: 1 đã được trả tiền trước đó. Không cho phép thanh toán trùng.
+2026-05-25T15:10:43.910+07:00  WARN 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.lang.IllegalArgumentException: Đơn hàng đã được thanh toán từ trước]
+2026-05-25T15:11:08.764+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-25T15:11:08.967+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-25T15:11:08.971+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-25T15:11:08.974+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-25T15:11:08.981+07:00  INFO 42024 --- [PTIT_CNTT2_IT211_SS10_EX2] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
